@@ -16,5 +16,3 @@ node_modules
 .vercel
 .env*
 
-# fila local de leads do `next dev` (dado pessoal de teste)
-.fila-local/
