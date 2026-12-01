@@ -10,10 +10,11 @@ import AnnouncementBanner from '@/components/announcement-banner'
 import CategoryFilter from '@/components/blog/category-filter'
 import BlogSearch from '@/components/blog/blog-search'
 import ArticleCard from '@/components/blog/article-card'
+import { openConsultation } from '@/lib/consultation'
 import { getPublishedArticles, getRelatedArticles, BLOG_CATEGORIES, CTA_URL } from '@/lib/articles'
 
 const LOCALE = 'en-US' as const
-const CTA_CLICK = () => window.open(CTA_URL, '_blank')
+const CTA_CLICK = openConsultation
 
 // All grid cards: published articles + coming-soon previews from related cards
 const publishedArticles = getPublishedArticles(LOCALE)

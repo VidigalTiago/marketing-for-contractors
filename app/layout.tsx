@@ -4,6 +4,7 @@ import { Suspense } from 'react'
 import type { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
 import MixpanelProvider from '@/components/mixpanel-provider'
+import ConsultationHost from '@/components/consultation-host'
 import './globals.css'
 
 const inter = Inter({
@@ -197,6 +198,7 @@ export default function RootLayout({
           <MixpanelProvider />
         </Suspense>
         {children}
+        <ConsultationHost />
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>

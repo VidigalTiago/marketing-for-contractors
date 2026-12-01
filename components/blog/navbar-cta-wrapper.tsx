@@ -1,8 +1,8 @@
 'use client'
 
 import Navbar from '@/components/navbar'
-import { CTA_URL } from '@/lib/articles'
+import { openConsultation } from '@/lib/consultation'
 
 export default function NavbarCTAWrapper() {
-  return <Navbar onCTAClick={() => window.open(CTA_URL, '_blank')} />
+  return <Navbar onCTAClick={openConsultation} />
 }

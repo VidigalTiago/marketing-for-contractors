@@ -2,11 +2,10 @@
 
 import Navbar from '@/components/navbar'
 import Footer from '@/components/footer'
+import { openConsultation } from '@/lib/consultation'
 
 export default function PrivacyPolicyPage() {
-  const handleCTAClick = () => {
-    window.open('https://calendly.com/contact-mktforcontractors/90min', '_blank')
-  }
+  const handleCTAClick = openConsultation
 
   return (
     <div className="min-h-screen bg-white flex flex-col">

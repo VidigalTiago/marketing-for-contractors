@@ -34,7 +34,8 @@ export const SITE_URL = 'https://www.mktforcontractors.com'
 //
 // ⚠️ Not the same thing as the WhatsApp links on /br and the thank-you pages:
 // those are post-conversion contact, exist in EN too, and are unrelated to this.
-export const CTA_URL = 'https://calendly.com/contact-mktforcontractors/90min'
+// '#consultation' abre o formulario (components/consultation-host.tsx), nao mais o Calendly
+export const CTA_URL = '#consultation'
 export const CTA_URL_PT = 'https://calendly.com/contact-mktforcontractors/90min'
 
 export function getCtaUrl(locale: SupportedLocale): string {

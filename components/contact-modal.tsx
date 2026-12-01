@@ -1,59 +1,73 @@
 'use client'
 
-import { useState } from 'react'
-import { X, ArrowRight, CheckCircle2 } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
+import { useRouter } from 'next/navigation'
+import { X, ArrowRight, Loader2 } from 'lucide-react'
+import { trackEvent } from '@/lib/mixpanel'
+import { getTouches } from '@/lib/consultation'
 
 interface ContactModalProps {
   open: boolean
   onClose: () => void
 }
 
-const budgetOptions = [
-  'Less than US$1,000/month',
-  'US$1,000–2,500/month',
-  'US$2,500–5,000/month',
-  'US$5,000–10,000/month',
-  'More than US$10,000/month',
-  'Not sure yet',
-]
+const VAZIO = { name: '', email: '', phone: '', website: '', company_fax: '' }
 
-const serviceOptions = [
-  'Roofing',
-  'Siding',
-  'Decking',
-  'Kitchen Remodeling',
-  'Bathroom Remodeling',
-  'Flooring',
-  'Home Additions',
-  'Custom Homes',
-  'General Contracting',
-  'Other',
-]
+const campo =
+  'w-full border border-[#D0D5DD] bg-white px-3 py-2.5 text-base sm:text-sm text-[#0A0A0A] placeholder:text-[#98A2B3] focus:outline-none focus:border-[#1565D8] transition-colors'
+const rotulo = 'block text-xs font-semibold text-[#0A0A0A] mb-1.5 uppercase tracking-wider'
 
 export default function ContactModal({ open, onClose }: ContactModalProps) {
-  const [submitted, setSubmitted] = useState(false)
-  const [form, setForm] = useState({
-    name: '',
-    company: '',
-    website: '',
-    services: '',
-    budget: '',
-    email: '',
-    phone: '',
-    message: '',
-  })
+  const router = useRouter()
+  const [form, setForm] = useState(VAZIO)
+  const [sending, setSending] = useState(false)
+  const [error, setError] = useState('')
+  const primeiro = useRef<HTMLInputElement>(null)
+
+  useEffect(() => {
+    if (!open) return
+    trackEvent('consultation_form_opened', { path: window.location.pathname })
+    primeiro.current?.focus()
+    const tecla = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose()
+    }
+    document.addEventListener('keydown', tecla)
+    const rolagem = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    return () => {
+      document.removeEventListener('keydown', tecla)
+      document.body.style.overflow = rolagem
+    }
+  }, [open, onClose])
 
   if (!open) return null
 
-  const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
-  ) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setForm((f) => ({ ...f, [e.target.name]: e.target.value }))
   }
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    setSubmitted(true)
+    if (sending) return
+    setSending(true)
+    setError('')
+    try {
+      const r = await fetch('/api/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...form, page: window.location.pathname, ...getTouches() }),
+      })
+      if (!r.ok) throw new Error(String(r.status))
+      trackEvent('consultation_form_submitted', { path: window.location.pathname })
+      setForm(VAZIO)
+      onClose()
+      router.push('/thank-you')
+    } catch {
+      setError(
+        'Something went wrong and your request was not sent. Please try again, or email contact@mktforcontractors.com.'
+      )
+      setSending(false)
+    }
   }
 
   return (
@@ -64,14 +78,10 @@ export default function ContactModal({ open, onClose }: ContactModalProps) {
       aria-labelledby="modal-title"
     >
       {/* Backdrop */}
-      <div
-        className="absolute inset-0 bg-[#0A0A0A]/80 backdrop-blur-sm"
-        onClick={onClose}
-      />
+      <div className="absolute inset-0 bg-[#0A0A0A]/80 backdrop-blur-sm" onClick={onClose} />
 
       {/* Modal */}
-      <div className="relative bg-white w-full max-w-xl max-h-[90vh] overflow-y-auto border border-[#D0D5DD] shadow-2xl">
-        {/* Corner marks */}
+      <div className="relative bg-white w-full max-w-md max-h-[90vh] overflow-y-auto border border-[#D0D5DD] shadow-2xl">
         <div className="absolute top-0 left-0 w-4 h-4 border-l-2 border-t-2 border-[#1565D8]" />
         <div className="absolute top-0 right-0 w-4 h-4 border-r-2 border-t-2 border-[#1565D8]" />
 
@@ -81,7 +91,7 @@ export default function ContactModal({ open, onClose }: ContactModalProps) {
             <div className="flex items-center gap-2 mb-1">
               <div className="w-4 h-px bg-[#1565D8]" />
               <span className="text-[10px] font-semibold uppercase tracking-widest text-[#1565D8]">
-                Partnership Inquiry
+                Free Assessment
               </span>
             </div>
             <h2 id="modal-title" className="text-lg font-extrabold text-[#0A0A0A]">
@@ -89,174 +99,130 @@ export default function ContactModal({ open, onClose }: ContactModalProps) {
             </h2>
           </div>
           <button
+            type="button"
             onClick={onClose}
             className="p-2 text-[#667085] hover:text-[#0A0A0A] transition-colors"
-            aria-label="Close modal"
+            aria-label="Close"
           >
             <X size={18} />
           </button>
         </div>
 
         {/* Body */}
-        <div className="p-6">
-          {submitted ? (
-            <div className="py-12 flex flex-col items-center justify-center text-center gap-4">
-              <div className="w-14 h-14 border border-[#1565D8]/30 bg-[#1565D8]/5 flex items-center justify-center">
-                <CheckCircle2 size={28} className="text-[#1565D8]" />
-              </div>
-              <div>
-                <h3 className="text-lg font-extrabold text-[#0A0A0A] mb-2">
-                  Message Received
-                </h3>
-                <p className="text-sm text-[#667085] leading-relaxed max-w-xs mx-auto">
-                  I&apos;ll review your information and reach out within 1–2 business days to discuss your project.
-                </p>
-              </div>
-              <button
-                onClick={onClose}
-                className="mt-2 border border-[#D0D5DD] px-5 py-2.5 text-sm font-semibold text-[#0A0A0A] hover:border-[#1565D8] transition-colors"
-              >
-                Close
-              </button>
-            </div>
-          ) : (
-            <form onSubmit={handleSubmit} className="space-y-4">
-              <div className="grid sm:grid-cols-2 gap-4">
-                <div>
-                  <label className="block text-xs font-semibold text-[#0A0A0A] mb-1.5 uppercase tracking-wider">
-                    Name <span className="text-[#1565D8]">*</span>
-                  </label>
-                  <input
-                    name="name"
-                    value={form.name}
-                    onChange={handleChange}
-                    required
-                    placeholder="John Smith"
-                    className="w-full border border-[#D0D5DD] bg-white px-3 py-2.5 text-sm text-[#0A0A0A] placeholder:text-[#D0D5DD] focus:outline-none focus:border-[#1565D8] transition-colors"
-                  />
-                </div>
-                <div>
-                  <label className="block text-xs font-semibold text-[#0A0A0A] mb-1.5 uppercase tracking-wider">
-                    Company Name <span className="text-[#1565D8]">*</span>
-                  </label>
-                  <input
-                    name="company"
-                    value={form.company}
-                    onChange={handleChange}
-                    required
-                    placeholder="Smith Contractors LLC"
-                    className="w-full border border-[#D0D5DD] bg-white px-3 py-2.5 text-sm text-[#0A0A0A] placeholder:text-[#D0D5DD] focus:outline-none focus:border-[#1565D8] transition-colors"
-                  />
-                </div>
-              </div>
+        <form onSubmit={handleSubmit} className="p-6 space-y-4">
+          <div>
+            <label htmlFor="lead-name" className={rotulo}>
+              Name <span className="text-[#1565D8]">*</span>
+            </label>
+            <input
+              ref={primeiro}
+              id="lead-name"
+              name="name"
+              value={form.name}
+              onChange={handleChange}
+              required
+              maxLength={120}
+              autoComplete="name"
+              placeholder="John Smith"
+              className={campo}
+            />
+          </div>
 
-              <div>
-                <label className="block text-xs font-semibold text-[#0A0A0A] mb-1.5 uppercase tracking-wider">
-                  Website
-                </label>
-                <input
-                  name="website"
-                  value={form.website}
-                  onChange={handleChange}
-                  placeholder="https://yourcompany.com"
-                  className="w-full border border-[#D0D5DD] bg-white px-3 py-2.5 text-sm text-[#0A0A0A] placeholder:text-[#D0D5DD] focus:outline-none focus:border-[#1565D8] transition-colors"
-                />
-              </div>
+          <div>
+            <label htmlFor="lead-email" className={rotulo}>
+              Email <span className="text-[#1565D8]">*</span>
+            </label>
+            <input
+              id="lead-email"
+              type="email"
+              name="email"
+              value={form.email}
+              onChange={handleChange}
+              required
+              maxLength={160}
+              autoComplete="email"
+              placeholder="john@company.com"
+              className={campo}
+            />
+          </div>
 
-              <div>
-                <label className="block text-xs font-semibold text-[#0A0A0A] mb-1.5 uppercase tracking-wider">
-                  Services Offered <span className="text-[#1565D8]">*</span>
-                </label>
-                <select
-                  name="services"
-                  value={form.services}
-                  onChange={handleChange}
-                  required
-                  className="w-full border border-[#D0D5DD] bg-white px-3 py-2.5 text-sm text-[#0A0A0A] focus:outline-none focus:border-[#1565D8] transition-colors appearance-none"
-                >
-                  <option value="">Select primary service</option>
-                  {serviceOptions.map((s) => (
-                    <option key={s} value={s}>{s}</option>
-                  ))}
-                </select>
-              </div>
+          <div>
+            <label htmlFor="lead-phone" className={rotulo}>
+              Phone <span className="text-[#1565D8]">*</span>
+            </label>
+            <input
+              id="lead-phone"
+              type="tel"
+              name="phone"
+              value={form.phone}
+              onChange={handleChange}
+              required
+              maxLength={40}
+              autoComplete="tel"
+              placeholder="(555) 000-0000"
+              className={campo}
+            />
+          </div>
 
-              <div>
-                <label className="block text-xs font-semibold text-[#0A0A0A] mb-1.5 uppercase tracking-wider">
-                  Monthly Ad Spend <span className="text-[#1565D8]">*</span>
-                </label>
-                <select
-                  name="budget"
-                  value={form.budget}
-                  onChange={handleChange}
-                  required
-                  className="w-full border border-[#D0D5DD] bg-white px-3 py-2.5 text-sm text-[#0A0A0A] focus:outline-none focus:border-[#1565D8] transition-colors appearance-none"
-                >
-                  <option value="">Select budget range</option>
-                  {budgetOptions.map((b) => (
-                    <option key={b} value={b}>{b}</option>
-                  ))}
-                </select>
-              </div>
+          <div>
+            <label htmlFor="lead-website" className={rotulo}>
+              Website
+            </label>
+            <input
+              id="lead-website"
+              name="website"
+              value={form.website}
+              onChange={handleChange}
+              maxLength={200}
+              autoComplete="url"
+              inputMode="url"
+              placeholder="yourcompany.com"
+              className={campo}
+            />
+          </div>
 
-              <div className="grid sm:grid-cols-2 gap-4">
-                <div>
-                  <label className="block text-xs font-semibold text-[#0A0A0A] mb-1.5 uppercase tracking-wider">
-                    Email <span className="text-[#1565D8]">*</span>
-                  </label>
-                  <input
-                    type="email"
-                    name="email"
-                    value={form.email}
-                    onChange={handleChange}
-                    required
-                    placeholder="john@company.com"
-                    className="w-full border border-[#D0D5DD] bg-white px-3 py-2.5 text-sm text-[#0A0A0A] placeholder:text-[#D0D5DD] focus:outline-none focus:border-[#1565D8] transition-colors"
-                  />
-                </div>
-                <div>
-                  <label className="block text-xs font-semibold text-[#0A0A0A] mb-1.5 uppercase tracking-wider">
-                    Phone
-                  </label>
-                  <input
-                    type="tel"
-                    name="phone"
-                    value={form.phone}
-                    onChange={handleChange}
-                    placeholder="+1 (555) 000-0000"
-                    className="w-full border border-[#D0D5DD] bg-white px-3 py-2.5 text-sm text-[#0A0A0A] placeholder:text-[#D0D5DD] focus:outline-none focus:border-[#1565D8] transition-colors"
-                  />
-                </div>
-              </div>
+          {/* Campo escondido: gente não vê nem preenche, robô preenche */}
+          <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+            <label htmlFor="lead-company-fax">Company fax</label>
+            <input
+              id="lead-company-fax"
+              name="company_fax"
+              value={form.company_fax}
+              onChange={handleChange}
+              tabIndex={-1}
+              autoComplete="off"
+            />
+          </div>
 
-              <div>
-                <label className="block text-xs font-semibold text-[#0A0A0A] mb-1.5 uppercase tracking-wider">
-                  Message
-                </label>
-                <textarea
-                  name="message"
-                  value={form.message}
-                  onChange={handleChange}
-                  rows={3}
-                  placeholder="Tell me about your business and what you are looking to achieve..."
-                  className="w-full border border-[#D0D5DD] bg-white px-3 py-2.5 text-sm text-[#0A0A0A] placeholder:text-[#D0D5DD] focus:outline-none focus:border-[#1565D8] transition-colors resize-none"
-                />
-              </div>
-
-              <button
-                type="submit"
-                className="w-full flex items-center justify-center gap-2 bg-[#1565D8] text-white font-semibold py-3.5 text-sm hover:bg-[#1255c0] transition-colors duration-200"
-              >
-                Send Partnership Request
-                <ArrowRight size={16} />
-              </button>
-
-              <p className="text-[11px] text-[#667085] text-center">
-                No commitment required. I&apos;ll follow up within 1–2 business days.
-              </p>
-            </form>
+          {error && (
+            <p role="alert" className="text-xs text-[#B42318] leading-relaxed">
+              {error}
+            </p>
           )}
-        </div>
+
+          <button
+            type="submit"
+            disabled={sending}
+            data-event="consultation_form_submit"
+            className="w-full flex items-center justify-center gap-2 bg-[#1565D8] text-white font-semibold py-3.5 text-sm hover:bg-[#1255c0] disabled:opacity-70 transition-colors duration-200"
+          >
+            {sending ? (
+              <>
+                Sending
+                <Loader2 size={16} className="animate-spin" />
+              </>
+            ) : (
+              <>
+                Request My Consultation
+                <ArrowRight size={16} />
+              </>
+            )}
+          </button>
+
+          <p className="text-[11px] text-[#667085] text-center">
+            No commitment required. I&apos;ll follow up within 1–2 business days.
+          </p>
+        </form>
       </div>
     </div>
   )

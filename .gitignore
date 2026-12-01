@@ -15,3 +15,6 @@ node_modules
 .DS_Store
 .vercel
 .env*
+
+# fila local de leads do `next dev` (dado pessoal de teste)
+.fila-local/

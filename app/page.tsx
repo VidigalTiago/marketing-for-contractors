@@ -14,10 +14,9 @@ import PricingSection from '@/components/pricing-section'
 import PillarsSection from '@/components/pillars-section'
 import FinalCTASection from '@/components/final-cta-section'
 import Footer from '@/components/footer'
+import { openConsultation } from '@/lib/consultation'
 
-const handleCTAClick = () => {
-  window.open('https://calendly.com/contact-mktforcontractors/90min', '_blank')
-}
+const handleCTAClick = openConsultation
 
 export default function Page() {
   return (
