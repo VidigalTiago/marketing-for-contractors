@@ -12,6 +12,7 @@ const clients = [
   { name: 'Alyssa Flooring', logo: '/clients/alyssa-flooring.svg' },
   { name: 'Milher Fence & Construction', logo: '/clients/milher-fence.svg' },
   { name: 'Summer Pool Builders', logo: '/clients/summer-pool-builders.svg' },
+  { name: 'Vitória Meat Market', logo: '/clients/vitoria-meat-market.png' },
 ]
 
 export default function TrustSectionPT() {
