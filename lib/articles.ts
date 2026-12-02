@@ -2363,6 +2363,145 @@ export const articles: Article[] = [
       },
     },
   },
+  {
+    id: 'search-ads-vs-performance-max-for-general-contractors',
+    status: 'published',
+    featuredImage: '/images/blog/search-ads-vs-performance-max-for-general-contractors.svg',
+    relatedArticleIds: [
+      'general-contractor-marketing-guide',
+      'google-ads-for-general-contractors',
+      'google-ads-vs-local-services-ads',
+      'google-ads-budget-for-general-contractors',
+      'contractor-google-ads-not-generating-leads',
+      'best-google-ads-keywords-for-general-contractors',
+    ],
+    translations: {
+      'en-US': {
+        locale: 'en-US',
+        slug: 'search-ads-vs-performance-max-for-general-contractors',
+        path: '/blog/search-ads-vs-performance-max-for-general-contractors',
+        title: 'Search Ads vs Performance Max for General Contractors',
+        seoTitle: 'Search Ads vs Performance Max for General Contractors',
+        metaDescription: 'Compare Search campaigns and Performance Max for general contractors: keyword control, reporting visibility, brand safety, and lead quality controls.',
+        excerpt: 'Search and Performance Max are not competing platforms inside the same Google Ads account. Here is how keyword control, reporting, and brand safety actually differ, and when each one earns its place in a contractor campaign.',
+        category: 'Google Ads',
+        primaryKeyword: 'search ads vs performance max for contractors',
+        secondaryKeywords: [
+          'performance max for general contractors',
+          'search campaigns vs performance max',
+          'performance max lead generation',
+          'google ads campaign types for contractors',
+          'performance max search themes',
+          'performance max negative keywords',
+          'local services ads performance max migration',
+          'performance max vs search campaign',
+          'contractor google ads campaign type',
+          'performance max brand exclusions',
+        ],
+        featuredImageAlt: 'Comparison of Search campaigns and Performance Max inside a general contractor Google Ads account',
+        publishedDate: '2026-12-02',
+        updatedDate: '2026-12-02',
+        readingTime: 14,
+        canonicalUrl: `${SITE_URL}/blog/search-ads-vs-performance-max-for-general-contractors`,
+        faq: [
+          {
+            question: 'What is the main difference between a Search campaign and Performance Max for a general contractor?',
+            answer: 'A Search campaign is built around keywords the contractor chooses and bids on, with full visibility into which search term triggered each click. Performance Max is, in Google Ads Help\'s own words, "a goal-based campaign type that allows you to access all of your Google Ads inventory from a single campaign," covering Search, Display, YouTube, Discover, Gmail, and Maps. Instead of keywords, the contractor supplies conversion goals, creative assets, audience signals, and a budget, and Google\'s systems decide which inventory and which asset combination to serve. Search trades reach for control; Performance Max trades some control for reach and automation.',
+          },
+          {
+            question: 'Can a contractor target specific keywords inside Performance Max?',
+            answer: 'Not in the way a Search campaign does. Performance Max has search themes, which let an advertiser add up to 50 words and phrases per asset group that describe what customers are likely to search for. Google Ads Help is explicit that search themes are "optional and additive to the queries and placements Performance Max predicts will perform well," carrying "the same prioritization as your phrase match and broad match keywords in your Search campaigns." A search theme is a signal that guides the AI, not a locked keyword target the way an exact-match keyword is in a Search campaign.',
+          },
+          {
+            question: 'Will Performance Max take traffic away from a Search campaign that is already working?',
+            answer: 'Google Ads Help states that a Search campaign with an exact-match keyword, or one that is spell-corrected to the person\'s query, "will be preferred over Performance Max." If no keyword exactly matches across any match type, the campaign with the higher Ad Rank serves instead. Google describes this as campaigns in the same account that "don\'t compete against each other to drive up bids." In practice, a well-built Search campaign keeps control over the specific keyword themes it targets, and Performance Max fills in reach the Search campaign\'s keyword list does not cover.',
+          },
+          {
+            question: 'How can a contractor see which searches triggered a Performance Max ad?',
+            answer: 'Performance Max has its own search terms report, reached from the Campaigns menu by selecting "Search terms and landing pages for Performance Max." It shows the search terms that triggered ads, broken down by ad format, and which ones led to conversions, but it excludes store visits and store sales conversions, and historical data only goes back to March 2023. Google Ads Help also recommends prioritizing conversion data over clicks and impressions when reading this report, since some conversions are recorded without a directly attributed click.',
+          },
+          {
+            question: 'Do negative keywords work the same way in Performance Max as in Search?',
+            answer: 'No. Negative keywords inside Performance Max apply to Search and Shopping inventory only; they do not affect Display, YouTube, or Discover placements in the same campaign. Google Ads Help also recommends using brand exclusions rather than negative keywords to block a contractor\'s own brand name, because a brand exclusion list automatically blocks common misspellings and variants, though for Performance Max those exclusions apply only to Search, Shopping, and YouTube search inventory. Google Ads Help describes negative keywords in Performance Max as "a highly restrictive control that can harm performance by preventing the AI from finding valuable traffic" when overused.',
+          },
+          {
+            question: 'Is Performance Max only for e-commerce, or does it work for contractor lead generation?',
+            answer: 'Google Ads Help publishes dedicated best practices for Performance Max lead generation, recommending conversion actions like "Contact," "Submit Lead Form," "Book Appointment," "Request Quote," "Qualified Lead," or "Converted Lead," and advising advertisers to optimize to deeper funnel conversion actions where possible. For value-based bidding, Google recommends a conversion goal with at least 15 conversions in the last 30 days, and the campaign needs 1 to 6 weeks to exit the learning phase before being judged. The same guidance recommends qualifying questions on lead forms, reCAPTCHA, and server-side validation to protect lead quality.',
+          },
+          {
+            question: 'How does the Local Services Ads migration affect this decision?',
+            answer: 'Google has been migrating Local Services Ads out of its own standalone product and into Google Ads, where it now runs as a Performance Max campaign built around a pay-per-lead goal, starting August 2026 for selected home and storefront categories in the United States, expanding to service-area businesses in late 2026, and reaching non-US accounts and remaining categories in 2027. A contractor with an active Local Services Ads listing may already be running a form of Performance Max without having built one on purpose, which makes understanding how the campaign type behaves relevant regardless of whether a new campaign is launched.',
+          },
+          {
+            question: 'Should a general contractor run Search and Performance Max at the same time?',
+            answer: 'Google\'s own documentation presents the two as designed to complement each other, not as a choice between one or the other. A practical pattern is to keep tightly built Search campaigns for the specific, highest-value keyword themes a contractor already knows convert, while running Performance Max for broader reach across Display, YouTube, Discover, and Maps, plus the Local Services Ads inventory now folded into it. Choosing the same conversion goals across both campaign types, as Google recommends, keeps the signals feeding the account\'s optimization consistent instead of pulling in different directions.',
+          },
+        ],
+      },
+      'pt-BR': {
+        locale: 'pt-BR',
+        slug: 'search-ads-vs-performance-max-para-general-contractors',
+        path: '/br/blog/search-ads-vs-performance-max-para-general-contractors',
+        title: 'Search Ads vs Performance Max para General Contractors',
+        seoTitle: 'Search Ads vs Performance Max para General Contractors',
+        metaDescription: 'Compare campanhas de Search e Performance Max para general contractors: controle de palavra-chave, visibilidade de relatório, segurança de marca e qualidade de lead.',
+        excerpt: 'Search e Performance Max não são plataformas concorrentes dentro da mesma conta de Google Ads. Veja como o controle de palavra-chave, o relatório e a segurança de marca realmente diferem, e quando cada um merece lugar numa campanha de contractor.',
+        category: 'Google Ads',
+        primaryKeyword: 'search ads vs performance max para contractors',
+        secondaryKeywords: [
+          'performance max para general contractors',
+          'campanhas de search vs performance max',
+          'performance max para geração de leads',
+          'tipos de campanha de google ads para contractors',
+          'search themes do performance max',
+          'palavras-chave negativas no performance max',
+          'migração do local services ads para performance max',
+          'performance max vs campanha de search',
+          'tipo de campanha de google ads para contractor',
+          'exclusões de marca no performance max',
+        ],
+        featuredImageAlt: 'Comparação entre campanhas de Search e Performance Max dentro de uma conta de Google Ads de general contractor',
+        publishedDate: '2026-12-02',
+        updatedDate: '2026-12-02',
+        readingTime: 14,
+        canonicalUrl: `${SITE_URL}/br/blog/search-ads-vs-performance-max-para-general-contractors`,
+        faq: [
+          {
+            question: 'Qual é a principal diferença entre uma campanha de Search e o Performance Max para um general contractor?',
+            answer: 'Uma campanha de Search é construída em torno de palavras-chave que o contractor escolhe e dá lance, com visibilidade total sobre qual pesquisa acionou cada clique. O Performance Max é, nas palavras da própria Central de Ajuda do Google Ads, "um tipo de campanha baseado em metas que permite acessar todo o seu inventário do Google Ads a partir de uma única campanha" (tradução livre), cobrindo Search, Display, YouTube, Discover, Gmail e Maps. Em vez de palavra-chave, o contractor fornece metas de conversão, ativos criativos, sinais de público e orçamento, e os sistemas do Google decidem qual inventário e qual combinação de ativos exibir. O Search troca alcance por controle; o Performance Max troca parte do controle por alcance e automação.',
+          },
+          {
+            question: 'Um contractor consegue direcionar palavras-chave específicas dentro do Performance Max?',
+            answer: 'Não do mesmo jeito que numa campanha de Search. O Performance Max tem os search themes, que permitem adicionar até 50 palavras e frases por asset group descrevendo o que os clientes provavelmente pesquisam. A Central de Ajuda do Google Ads é explícita ao dizer que os search themes são "opcionais e complementares às pesquisas e posicionamentos que o Performance Max prevê que vão performar bem" (tradução livre), carregando "a mesma priorização que suas palavras-chave de correspondência de frase e ampla nas suas campanhas de Search" (tradução livre). Um search theme é um sinal que orienta a IA, não uma palavra-chave travada como a correspondência exata numa campanha de Search.',
+          },
+          {
+            question: 'O Performance Max vai roubar tráfego de uma campanha de Search que já está funcionando?',
+            answer: 'A Central de Ajuda do Google Ads afirma que uma campanha de Search com palavra-chave de correspondência exata, ou corrigida ortograficamente para a pesquisa da pessoa, "será preferida em relação ao Performance Max" (tradução livre). Se nenhuma palavra-chave corresponder exatamente em nenhum tipo de correspondência, a campanha com o Índice de Qualidade do Anúncio (Ad Rank) mais alto é exibida. O Google descreve isso como campanhas da mesma conta que "não competem entre si para aumentar os lances" (tradução livre). Na prática, uma campanha de Search bem construída mantém o controle sobre os temas de palavra-chave específicos que ela visa, e o Performance Max completa o alcance que a lista de palavra-chave da campanha de Search não cobre.',
+          },
+          {
+            question: 'Como um contractor vê quais pesquisas acionaram um anúncio do Performance Max?',
+            answer: 'O Performance Max tem o próprio relatório de search terms, acessado pelo menu Campanhas selecionando "Search terms and landing pages for Performance Max". Ele mostra as pesquisas que acionaram os anúncios, separadas por formato de anúncio, e quais delas geraram conversão, mas exclui visitas e vendas em loja física, e o histórico só existe a partir de março de 2023. A Central de Ajuda do Google Ads também recomenda priorizar o dado de conversão em vez de clique e impressão ao ler esse relatório, já que algumas conversões são registradas sem clique diretamente atribuído.',
+          },
+          {
+            question: 'As palavras-chave negativas funcionam igual no Performance Max e no Search?',
+            answer: 'Não. As palavras-chave negativas dentro do Performance Max se aplicam só ao inventário de Search e Shopping; elas não afetam os posicionamentos de Display, YouTube ou Discover na mesma campanha. A Central de Ajuda do Google Ads também recomenda usar exclusões de marca em vez de palavra-chave negativa para bloquear o próprio nome da marca do contractor, porque uma lista de exclusão de marca bloqueia automaticamente erros de digitação comuns e variações, embora no Performance Max essas exclusões se apliquem só ao inventário de Search, Shopping e busca do YouTube. A Central de Ajuda do Google Ads descreve a palavra-chave negativa no Performance Max como "um controle altamente restritivo que pode prejudicar o desempenho ao impedir a IA de encontrar tráfego valioso" (tradução livre) quando usada em excesso.',
+          },
+          {
+            question: 'O Performance Max é só para e-commerce, ou funciona para geração de leads de contractor?',
+            answer: 'A Central de Ajuda do Google Ads publica boas práticas dedicadas ao Performance Max para geração de leads, recomendando metas de conversão como "Contact", "Submit Lead Form", "Book Appointment", "Request Quote", "Qualified Lead" ou "Converted Lead", e orientando o anunciante a otimizar para ações de conversão mais profundas no funil sempre que possível. Para lance baseado em valor, o Google recomenda uma meta de conversão com pelo menos 15 conversões nos últimos 30 dias, e a campanha precisa de 1 a 6 semanas para saber da fase de aprendizado antes de ser avaliada. A mesma orientação recomenda perguntas de qualificação no formulário de lead, reCAPTCHA e validação no servidor para proteger a qualidade do lead.',
+          },
+          {
+            question: 'Como a migração do Local Services Ads afeta essa decisão?',
+            answer: 'O Google vem migrando o Local Services Ads do seu produto independente para dentro do Google Ads, onde agora roda como uma campanha Performance Max construída em torno de uma meta de pagamento por lead, começando em agosto de 2026 para categorias selecionadas de serviços residenciais e com loja física nos Estados Unidos, se expandindo para negócios com área de atuação no fim de 2026 e chegando a contas fora dos EUA e às categorias restantes em 2027. Um contractor com um anúncio ativo de Local Services Ads pode já estar rodando uma forma de Performance Max sem ter construído uma de propósito, o que torna entender como esse tipo de campanha funciona relevante mesmo sem lançar nenhuma campanha nova.',
+          },
+          {
+            question: 'Um general contractor deve rodar Search e Performance Max ao mesmo tempo?',
+            answer: 'A própria documentação do Google apresenta os dois como feitos para se complementar, não como uma escolha entre um ou outro. Um padrão prático é manter campanhas de Search bem construídas para os temas de palavra-chave específicos e de maior valor que o contractor já sabe que convertem, enquanto roda o Performance Max para alcance mais amplo em Display, YouTube, Discover e Maps, além do inventário de Local Services Ads agora incorporado a ele. Escolher as mesmas metas de conversão nos dois tipos de campanha, como o Google recomenda, mantém os sinais que alimentam a otimização da conta consistentes, em vez de puxarem para direções diferentes.',
+          },
+        ],
+      },
+    },
+  },
 ]
 
 // ─── Legacy compat shims (keep existing imports working) ─────────────────────
