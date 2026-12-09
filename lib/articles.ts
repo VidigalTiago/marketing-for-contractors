@@ -2502,6 +2502,145 @@ export const articles: Article[] = [
       },
     },
   },
+  {
+    id: 'track-calls-and-leads-from-google-ads',
+    status: 'published',
+    featuredImage: '/images/blog/track-calls-and-leads-from-google-ads.svg',
+    relatedArticleIds: [
+      'general-contractor-marketing-guide',
+      'google-ads-for-general-contractors',
+      'contractor-google-ads-not-generating-leads',
+      'contractor-leads-appointments',
+      'qualified-contractor-leads',
+      'contractor-marketing-roi',
+    ],
+    translations: {
+      'en-US': {
+        locale: 'en-US',
+        slug: 'how-to-track-calls-and-leads-from-google-ads',
+        path: '/blog/how-to-track-calls-and-leads-from-google-ads',
+        title: 'How to Track Calls and Leads From Google Ads',
+        seoTitle: 'How to Track Calls and Leads From Google Ads (Contractors)',
+        metaDescription: 'How general contractors track phone calls and form leads from Google Ads: the four call conversion types, count settings, call reporting, and offline imports.',
+        excerpt: 'Most contractor leads arrive by phone, and a call nobody records looks exactly like a campaign that failed. Here is how Google Ads actually tracks calls and forms, which settings decide what gets counted, and how to carry the outcome back from your CRM.',
+        category: 'Google Ads',
+        primaryKeyword: 'how to track calls from google ads',
+        secondaryKeywords: [
+          'google ads call tracking for contractors',
+          'track leads from google ads',
+          'google ads phone call conversions',
+          'google forwarding number',
+          'call reporting google ads',
+          'website call conversion tracking',
+          'import call conversions google ads',
+          'google ads conversion counting one vs every',
+          'primary vs secondary conversion actions',
+          'contractor lead tracking',
+        ],
+        featuredImageAlt: 'Diagram of the four ways Google Ads tracks phone calls and leads for a general contractor',
+        publishedDate: '2026-12-09',
+        updatedDate: '2026-12-09',
+        readingTime: 13,
+        canonicalUrl: `${SITE_URL}/blog/how-to-track-calls-and-leads-from-google-ads`,
+        faq: [
+          {
+            question: 'How many ways can Google Ads track phone calls?',
+            answer: 'Google Ads Help lists four: calls from ads (call-only ads and call or location assets), calls to a phone number on your website (a Google forwarding number replaces your number for people who clicked an ad), clicks on a number on your mobile website (which counts the tap, not the call), and imported call conversions, where you upload which tracked calls led to a sale or another valuable outcome. A contractor usually needs the first two at minimum, because most phone leads either dial straight from the ad or visit the site first and then call.',
+          },
+          {
+            question: 'What is a Google forwarding number?',
+            answer: 'It is a phone number owned by Google that is shown in place of your business number so Google can tell which calls came from your ads. Google Ads Help explains that it tries to match your area code and otherwise falls back to a local or toll-free number, and that because Google owns these numbers they can change or be reassigned. Tracking calls from ads, calls from your website, and importing call conversions all require Google forwarding numbers, and they are only available in a listed set of countries that includes the United States.',
+          },
+          {
+            question: 'Does clicking a phone number on a mobile site count as a call?',
+            answer: 'No. Google Ads Help states that this feature "only tracks clicks on your phone number, not actual phone calls." A tap can end in a hang-up before the phone ever rings, so a click conversion is a weaker signal than a tracked call with a minimum length. If you track both, consider keeping the click action as secondary so the same lead is not counted twice in the Conversions column.',
+          },
+          {
+            question: 'Should lead conversions be set to count "One" or "Every"?',
+            answer: 'For leads, Google Ads Help recommends "One," because usually only one unique lead per ad click adds value to the business. "One" is already the default for calls from ads and calls to a phone number on your website, but "Every" is the default for website actions, clicks on a mobile phone number, and imports. A contractor whose form conversion was created as a website action may be counting a homeowner who submits twice as two leads, so it is worth checking the setting on each action. A change only applies to future conversions.',
+          },
+          {
+            question: 'What is the difference between primary and secondary conversion actions?',
+            answer: 'The Conversions column, which Smart Bidding optimizes toward, includes only primary conversion actions. The All conversions column includes primary and secondary actions. Making the actions that represent a real lead primary, and observational actions like a phone number tap secondary, keeps bidding focused on leads instead of on every small interaction.',
+          },
+          {
+            question: 'Can I track calls from my existing call tracking software in Google Ads?',
+            answer: 'Google\'s own call conversion import requires Google forwarding numbers: the call has to start from a call-only ad, a call asset, or a website call with Google call tracking turned on. A third-party call tracking platform that uses its own numbers connects to Google Ads through its own integration, so the setup and its limits are documented by that vendor. Either way, if two systems track the same calls, Google Ads Help advises including only one of them in Conversions to avoid counting each call twice. When the site swaps numbers dynamically, Google also asks you to verify the domain, for example by linking Search Console.',
+          },
+          {
+            question: 'How do I tell Google Ads which calls turned into jobs?',
+            answer: 'Use call conversion import. You keep a record of the caller\'s phone number and the call start time for calls that became a sale or another valuable outcome, then upload them with the conversion name. Google matches them to calls its forwarding numbers already tracked. Google Ads Help notes that conversions within one day of the click may not be recordable yet, recommends uploading an extra day each time (duplicates are not counted), and warns that imported conversions cannot be removed once imported. For form leads, enhanced conversions for leads plays the same role using hashed data from your CRM.',
+          },
+          {
+            question: 'Why do my call numbers in Google Ads not match the calls my office received?',
+            answer: 'There are several legitimate reasons. Google Ads Help says calls are reported on the day they happen, while call conversions are reported on the day of the ad click, so a call made days after the click lands in a different date range. Only calls that meet your minimum call length count as conversions. Hand-dialed calls to a forwarding number are counted at the campaign and ad group level but not at the keyword or ad level. And a call that came through a number Google did not track, such as one printed on a truck or a yard sign, never reaches the account at all.',
+          },
+        ],
+      },
+      'pt-BR': {
+        locale: 'pt-BR',
+        slug: 'como-rastrear-ligacoes-e-leads-do-google-ads',
+        path: '/br/blog/como-rastrear-ligacoes-e-leads-do-google-ads',
+        title: 'Como Rastrear Ligações e Leads do Google Ads',
+        seoTitle: 'Como Rastrear Ligações e Leads do Google Ads (Contractors)',
+        metaDescription: 'Como o general contractor rastreia ligações e leads de formulário do Google Ads: os quatro tipos de conversão de ligação, contagem, call reporting e importação.',
+        excerpt: 'A maior parte dos leads de contractor chega por telefone, e uma ligação que ninguém registra parece exatamente uma campanha que fracassou. Veja como o Google Ads rastreia ligações e formulários de verdade, quais configurações decidem o que é contado e como levar o resultado do CRM de volta para a conta.',
+        category: 'Google Ads',
+        primaryKeyword: 'como rastrear ligações do google ads',
+        secondaryKeywords: [
+          'rastreamento de ligações no google ads para contractors',
+          'rastrear leads do google ads',
+          'conversão de ligação no google ads',
+          'número de encaminhamento do google',
+          'call reporting no google ads',
+          'conversão de ligação pelo site',
+          'importar conversões de ligação',
+          'contagem de conversão uma ou todas',
+          'conversão principal e secundária',
+          'rastreamento de leads de contractor',
+        ],
+        featuredImageAlt: 'Diagrama das quatro formas de o Google Ads rastrear ligações e leads de um general contractor',
+        publishedDate: '2026-12-09',
+        updatedDate: '2026-12-09',
+        readingTime: 13,
+        canonicalUrl: `${SITE_URL}/br/blog/como-rastrear-ligacoes-e-leads-do-google-ads`,
+        faq: [
+          {
+            question: 'De quantas formas o Google Ads rastreia ligações?',
+            answer: 'A Central de Ajuda do Google Ads lista quatro: ligações a partir do anúncio (anúncios só de chamada e ativos de chamada ou de local), ligações para o número do site (um número de encaminhamento do Google substitui o seu para quem clicou num anúncio), cliques no número do site no celular (que contam o toque, não a ligação) e conversões de ligação importadas, quando você sobe quais ligações rastreadas viraram venda ou outro resultado de valor. Na prática o contractor precisa pelo menos das duas primeiras, porque a maior parte dos leads por telefone ou liga direto do anúncio ou passa pelo site antes de ligar.',
+          },
+          {
+            question: 'O que é o número de encaminhamento do Google?',
+            answer: 'É um número de telefone do próprio Google exibido no lugar do número da empresa, para o Google saber quais ligações vieram dos anúncios. A Central de Ajuda explica que ele tenta usar o mesmo código de área do seu número e, se não der, usa um número local ou gratuito, e que, como esses números pertencem ao Google, eles podem mudar ou ser reatribuídos. Rastrear ligações do anúncio, ligações do site e importar conversões de ligação dependem desse número, que só existe numa lista de países que inclui os Estados Unidos.',
+          },
+          {
+            question: 'Tocar no número do site pelo celular conta como ligação?',
+            answer: 'Não. A Central de Ajuda do Google Ads diz que esse recurso "rastreia só os cliques no número de telefone, não as ligações em si" (tradução livre). O toque pode terminar antes de o telefone tocar, então a conversão de clique é um sinal mais fraco que uma ligação rastreada com duração mínima. Se você rastreia as duas, vale deixar a de clique como secundária, para o mesmo lead não ser contado duas vezes na coluna Conversões.',
+          },
+          {
+            question: 'A conversão de lead deve contar "Uma" ou "Todas"?',
+            answer: 'Para lead, a Central de Ajuda recomenda "Uma", porque normalmente só um lead único por clique no anúncio tem valor para a empresa. "Uma" já é o padrão para ligações do anúncio e ligações para o número do site, mas "Todas" é o padrão para ações no site, cliques no número pelo celular e importações. Um contractor cuja conversão de formulário foi criada como ação no site pode estar contando como dois leads o dono de casa que envia o formulário duas vezes, então vale conferir a configuração de cada ação. A mudança só vale para conversões futuras.',
+          },
+          {
+            question: 'Qual a diferença entre conversão principal e secundária?',
+            answer: 'A coluna Conversões, que é o alvo do Smart Bidding, inclui só as ações de conversão principais. A coluna Todas as conversões inclui as principais e as secundárias. Deixar como principal o que representa um lead de verdade, e como secundária a ação que só observa, como o toque no número, mantém o lance focado em lead e não em qualquer interação pequena.',
+          },
+          {
+            question: 'Dá para rastrear no Google Ads as ligações do meu software de call tracking atual?',
+            answer: 'A importação de conversões de ligação do próprio Google exige número de encaminhamento do Google: a ligação precisa começar num anúncio só de chamada, num ativo de chamada ou numa ligação pelo site com o rastreamento do Google ligado. Uma plataforma de call tracking de terceiros, que usa números próprios, se conecta ao Google Ads pela integração dela, então a configuração e os limites estão na documentação do fornecedor. Nos dois casos, se dois sistemas rastreiam as mesmas ligações, a Central de Ajuda orienta a incluir só um deles em Conversões, para cada ligação não ser contada duas vezes. Quando o site troca o número dinamicamente, o Google também pede a verificação do domínio, por exemplo vinculando o Search Console.',
+          },
+          {
+            question: 'Como eu aviso o Google Ads quais ligações viraram obra?',
+            answer: 'Pela importação de conversões de ligação. Você guarda o número de quem ligou e o horário de início das ligações que viraram venda ou outro resultado de valor, e sobe esses dados com o nome da conversão. O Google cruza com as ligações que os números de encaminhamento dele já rastrearam. A Central de Ajuda avisa que conversões com menos de um dia desde o clique podem ainda não ser registradas, recomenda subir um dia a mais a cada envio (duplicadas não são contadas) e alerta que conversão importada não pode ser removida depois. Para lead de formulário, as conversões otimizadas para leads cumprem o mesmo papel com dados criptografados do CRM.',
+          },
+          {
+            question: 'Por que o número de ligações no Google Ads não bate com as ligações que o escritório recebeu?',
+            answer: 'Existem vários motivos legítimos. A Central de Ajuda diz que as ligações aparecem no dia em que acontecem, mas as conversões de ligação aparecem no dia do clique no anúncio, então uma ligação feita dias depois do clique cai em outro período. Só as ligações que passam da duração mínima contam como conversão. Ligações discadas à mão para o número de encaminhamento contam no nível de campanha e grupo de anúncios, mas não no de palavra-chave ou anúncio. E a ligação que veio de um número que o Google não rastreia, como o pintado na caminhonete ou na placa da obra, nunca chega à conta.',
+          },
+        ],
+      },
+    },
+  },
 ]
 
 // ─── Legacy compat shims (keep existing imports working) ─────────────────────
