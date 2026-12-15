@@ -6,7 +6,8 @@ import { useEffect, useState } from 'react'
 const clients = [
   // Ocultado temporariamente
   // { name: 'AIM Construction', logo: '/clients/aim-constr.png' },
-  { name: 'Winterhill Builders', logo: '/clients/winterhill-builders.png' },
+  // Ocultado temporariamente (pedido do Tiago, 15/12/2026)
+  // { name: 'Winterhill Builders', logo: '/clients/winterhill-builders.png' },
   { name: 'Home Identity', logo: '/clients/home-identity.png' },
   { name: 'Top GM Construction', logo: '/clients/top-gm-construction.png' },
   { name: 'Forma Construction', logo: '/logos/forma-construction.webp' },
