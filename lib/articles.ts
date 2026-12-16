@@ -2641,6 +2641,145 @@ export const articles: Article[] = [
       },
     },
   },
+  {
+    id: 'local-services-ads-for-general-contractors',
+    status: 'published',
+    featuredImage: '/images/blog/local-services-ads-for-general-contractors.svg',
+    relatedArticleIds: [
+      'google-ads-vs-local-services-ads',
+      'search-ads-vs-performance-max-for-general-contractors',
+      'local-seo-general-contractors',
+      'contractor-leads-appointments',
+      'track-calls-and-leads-from-google-ads',
+      'angi-leads-vs-google-ads-for-contractors',
+    ],
+    translations: {
+      'en-US': {
+        locale: 'en-US',
+        slug: 'google-local-services-ads-for-general-contractors',
+        path: '/blog/google-local-services-ads-for-general-contractors',
+        title: 'Google Local Services Ads for General Contractors',
+        seoTitle: 'Google Local Services Ads for General Contractors (2026 Guide)',
+        metaDescription: 'How Local Services Ads work for general contractors: verification, what counts as a paid lead, ranking, automatic credits, and the move into Google Ads.',
+        excerpt: 'Local Services Ads charge per contact, rank on profile quality and responsiveness, and are moving into Google Ads as Performance Max with pay per lead goals. Here is how the program works for a general contractor, and what the migration changes.',
+        category: 'Google Ads',
+        primaryKeyword: 'local services ads for general contractors',
+        secondaryKeywords: [
+          'google local services ads contractors',
+          'local services ads verification',
+          'google verified badge contractor',
+          'local services ads ranking factors',
+          'local services ads lead credits',
+          'local services ads dispute',
+          'local services ads performance max migration',
+          'pay per lead google ads',
+          'local services ads budget',
+          'lsa for general contractors',
+        ],
+        featuredImageAlt: 'Diagram of how Google Local Services Ads work for a general contractor: verification, paid leads, ranking, and the move into Google Ads',
+        publishedDate: '2026-12-16',
+        updatedDate: '2026-12-16',
+        readingTime: 12,
+        canonicalUrl: `${SITE_URL}/blog/google-local-services-ads-for-general-contractors`,
+        faq: [
+          {
+            question: 'How do Local Services Ads work for general contractors?',
+            answer: 'Local Services Ads are a pay per lead format. Instead of choosing keywords, you choose service categories, job types, and a service area, pass Google\'s screening, and your listing appears at the top of Google Search and Google Maps for matching searches. Google Ads Help says you pay when a potential customer contacts you through the ad by phone call, message, or booking, and standard clicks on the ad are free. Availability depends on category and location, so confirm it in your own account.',
+          },
+          {
+            question: 'Are Local Services Ads moving into Google Ads?',
+            answer: 'Yes. Google Ads Help explains that existing Local Services campaigns are being migrated into Google Ads as Performance Max campaigns with pay per lead goals. The first phase began in August 2026 for select home and storefront service advertisers in the United States, service area businesses without storefronts follow in late 2026, and non US accounts and the remaining categories move in 2027. Google emails the advertiser 14 days before the migration date. You still pay only for valid leads, ads keep the same positions on Search and Maps, and the campaign stays keywordless.',
+          },
+          {
+            question: 'What counts as a charged lead in Local Services Ads?',
+            answer: 'According to Google Ads Help, a valid lead is an answered call or a callback where you speak with the customer, a missed call during business hours where the caller stays on the line for more than 20 seconds, a text message or email, a voicemail, or a booking request (United States and Canada only). Spam and duplicates are filtered, callers who hang up in a phone menu without pressing a key are not charged, repeat contacts from the same number or email within 15 days are not charged again, and missed calls outside your ad schedule or business hours are not charged.',
+          },
+          {
+            question: 'Can I still dispute a bad Local Services lead?',
+            answer: 'Not manually, once your account has migrated. Google Ads Help states that manual lead disputes are no longer supported. Instead, Google assesses lead quality over a 30 day period and credits leads judged poor quality, duplicate, or invalid automatically. Local Services Help adds that Google no longer gives credits for "job type not serviced" or "geo not serviced" leads, so the way to avoid paying for out of scope leads is to set your job types and service area carefully.',
+          },
+          {
+            question: 'How do Local Services Ads decide who ranks first?',
+            answer: 'Local Services Help describes an auction that takes into account your bid and overall profile quality. Profile quality includes your rating, number of reviews, average response time, use of high quality images, and completed verification checks. The likelihood of a lead also matters, including responsiveness (missed calls can hurt it), relevance to the search, and whether message and booking leads are on. Google says higher quality profiles may rank higher and may also pay lower costs per lead.',
+          },
+          {
+            question: 'What verification does a contractor need for Local Services Ads?',
+            answer: 'It varies by category and location. For United States businesses, Local Services Help describes criminal background checks for all owners and, in applicable categories, for every worker who performs core services at the customer\'s home, including subcontractors (office staff are exempt and the business is not charged). Registration uses a D-U-N-S number, which can take up to 30 days to obtain. Insurance is proven with a certificate showing a policy number and valid for at least 14 days after submission, and state licenses are checked against state databases. After migration, Google Ads Help says insurance and license reverification are no longer required.',
+          },
+          {
+            question: 'What happens to my Local Services budget and bids after the migration?',
+            answer: 'Google Ads Help says the historical average weekly budget is divided by 7 to become a daily average, and monthly spend will not exceed that daily average times 30.4. Manual bidding, such as setting a maximum cost per lead, is no longer supported; the campaign defaults to Maximize Conversions, and separate per vertical targets merge into one campaign level Target CPA. To keep different bids for different kinds of work, you need separate campaigns.',
+          },
+          {
+            question: 'Should a general contractor use Local Services Ads or Search campaigns?',
+            answer: 'Many contractors use both. Local Services suits a business that answers quickly, has a solid review base, and wants homeowners ready to talk now, but it offers less control: no keywords, no landing page, no ad copy. Search campaigns give more room to filter for specialized or high value projects. The way to decide the split is to track both in the CRM and compare cost per booked estimate and cost per signed project, not cost per lead.',
+          },
+        ],
+      },
+      'pt-BR': {
+        locale: 'pt-BR',
+        slug: 'google-local-services-ads-para-general-contractors',
+        path: '/br/blog/google-local-services-ads-para-general-contractors',
+        title: 'Google Local Services Ads para General Contractors',
+        seoTitle: 'Google Local Services Ads para General Contractors (Guia 2026)',
+        metaDescription: 'Como o Local Services Ads funciona para general contractors: verificação, o que é lead cobrado, ranqueamento, crédito automático e a mudança para o Google Ads.',
+        excerpt: 'O Local Services Ads cobra por contato, ranqueia por qualidade do perfil e tempo de resposta, e está indo para dentro do Google Ads como Performance Max com pagamento por lead. Veja como o programa funciona para o general contractor e o que a migração muda.',
+        category: 'Google Ads',
+        primaryKeyword: 'local services ads para general contractors',
+        secondaryKeywords: [
+          'google local services ads para contractors',
+          'verificação do local services ads',
+          'selo google verified',
+          'ranqueamento do local services ads',
+          'crédito de lead no local services ads',
+          'contestar lead no local services ads',
+          'migração do local services ads para performance max',
+          'pagamento por lead no google ads',
+          'orçamento do local services ads',
+          'lsa para general contractors',
+        ],
+        featuredImageAlt: 'Diagrama de como o Google Local Services Ads funciona para um general contractor: verificação, lead cobrado, ranqueamento e a mudança para o Google Ads',
+        publishedDate: '2026-12-16',
+        updatedDate: '2026-12-16',
+        readingTime: 12,
+        canonicalUrl: `${SITE_URL}/br/blog/google-local-services-ads-para-general-contractors`,
+        faq: [
+          {
+            question: 'Como o Local Services Ads funciona para general contractors?',
+            answer: 'O Local Services Ads é um formato de pagamento por lead. Em vez de escolher palavras-chave, você escolhe categorias de serviço, tipos de trabalho e área de atendimento, passa pela triagem do Google, e o anúncio aparece no topo da Pesquisa e do Maps do Google nas buscas que combinam. A Central de Ajuda do Google Ads diz que você paga quando o cliente em potencial entra em contato pelo anúncio, por ligação, mensagem ou agendamento, e os cliques comuns são gratuitos. A disponibilidade depende da categoria e da região, então confirme na sua própria conta.',
+          },
+          {
+            question: 'O Local Services Ads está indo para dentro do Google Ads?',
+            answer: 'Sim. A Central de Ajuda do Google Ads explica que as campanhas de Local Services estão sendo migradas para o Google Ads como campanhas Performance Max com meta de pagamento por lead. A primeira fase começou em agosto de 2026 para anunciantes selecionados de serviço residencial e de loja física nos Estados Unidos, as empresas que atendem por área sem loja física vêm no fim de 2026, e as contas fora dos Estados Unidos e as categorias restantes migram em 2027. O Google avisa por e-mail 14 dias antes. Você continua pagando só por lead válido, o anúncio mantém as mesmas posições na Pesquisa e no Maps, e a campanha segue sem palavra-chave.',
+          },
+          {
+            question: 'O que conta como lead cobrado no Local Services Ads?',
+            answer: 'Segundo a Central de Ajuda do Google Ads, lead válido é a ligação atendida ou o retorno em que você fala com o cliente, a ligação perdida em horário comercial em que a pessoa fica na linha por mais de 20 segundos, a mensagem de texto ou e-mail, a mensagem de voz e o pedido de agendamento (só Estados Unidos e Canadá). Spam e duplicados são filtrados, quem desliga no menu eletrônico sem apertar tecla não é cobrado, o novo contato do mesmo telefone ou e-mail em até 15 dias não é cobrado de novo, e a ligação perdida fora da programação do anúncio ou do horário comercial também não.',
+          },
+          {
+            question: 'Ainda dá para contestar um lead ruim no Local Services?',
+            answer: 'Manualmente, não, depois que a conta migra. A Central de Ajuda do Google Ads diz que a contestação manual de lead não é mais aceita. No lugar dela, o Google avalia a qualidade do lead durante 30 dias e credita sozinho o lead de baixa qualidade, duplicado ou inválido. A Central de Ajuda do Local Services acrescenta que o Google não dá mais crédito para lead de "tipo de serviço não atendido" nem de "região não atendida", então o jeito de não pagar por lead fora do escopo é configurar com cuidado os tipos de serviço e a área de atendimento.',
+          },
+          {
+            question: 'Como o Local Services Ads decide quem aparece primeiro?',
+            answer: 'A Central de Ajuda do Local Services descreve um leilão que leva em conta o lance e a qualidade geral do perfil. A qualidade do perfil inclui nota, número de avaliações, tempo médio de resposta, uso de fotos de boa qualidade e as verificações concluídas. A chance de gerar lead também conta: o quanto você atende (ligação perdida pode pesar contra), a relevância para a busca e se os leads por mensagem e agendamento estão ligados. O Google diz que perfis de qualidade maior podem ranquear melhor e pagar menos por lead.',
+          },
+          {
+            question: 'Que verificação o contractor precisa para anunciar no Local Services?',
+            answer: 'Varia por categoria e região. Para empresas nos Estados Unidos, a Central de Ajuda do Local Services descreve verificação de antecedentes criminais de todos os donos e, nas categorias em que se aplica, de todo profissional que executa o serviço na casa do cliente, inclusive subcontratados (escritório fica de fora e a empresa não paga). O registro usa o número D-U-N-S, que pode levar até 30 dias para sair. O seguro é comprovado por certificado com número da apólice e validade de pelo menos 14 dias depois do envio, e a licença estadual é conferida na base do estado. Depois da migração, a Central de Ajuda do Google Ads diz que a reverificação de seguro e licença deixa de ser exigida.',
+          },
+          {
+            question: 'O que acontece com o orçamento e o lance do Local Services depois da migração?',
+            answer: 'A Central de Ajuda do Google Ads diz que a média histórica do orçamento semanal é dividida por 7 e vira média diária, e o gasto do mês não passa dessa média diária vezes 30,4. O lance manual, como definir um custo máximo por lead, deixa de existir; a campanha começa em Maximizar conversões, e as metas separadas por vertical viram um único CPA desejado da campanha. Para manter lances diferentes por tipo de trabalho, é preciso ter campanhas separadas.',
+          },
+          {
+            question: 'O general contractor deve usar Local Services Ads ou campanha de Pesquisa?',
+            answer: 'Muitos usam os dois. O Local Services combina com a empresa que atende rápido, tem boa base de avaliações e quer o dono de casa pronto para conversar agora, mas dá menos controle: sem palavra-chave, sem landing page, sem texto de anúncio. A campanha de Pesquisa dá mais espaço para filtrar obra especializada ou de valor alto. O jeito de decidir a divisão é acompanhar os dois no CRM e comparar custo por orçamento agendado e custo por obra fechada, não custo por lead.',
+          },
+        ],
+      },
+    },
+  },
 ]
 
 // ─── Legacy compat shims (keep existing imports working) ─────────────────────
