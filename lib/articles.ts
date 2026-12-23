@@ -2780,6 +2780,137 @@ export const articles: Article[] = [
       },
     },
   },
+  {
+    id: 'google-reviews-for-contractors',
+    status: 'published',
+    featuredImage: '/images/blog/google-reviews-for-contractors.svg',
+    relatedArticleIds: [
+      'local-seo-general-contractors',
+      'local-services-ads-for-general-contractors',
+      'follow-up-contractor-leads',
+      'qualified-contractor-leads',
+      'contractor-website-essentials',
+      'contractor-leads-appointments',
+    ],
+    translations: {
+      'en-US': {
+        locale: 'en-US',
+        slug: 'how-to-get-more-google-reviews-for-contractors',
+        path: '/blog/how-to-get-more-google-reviews-for-contractors',
+        title: 'How to Get More Google Reviews for Your Construction Company',
+        seoTitle: 'How to Get More Google Reviews for Contractors (2026)',
+        metaDescription: 'How general contractors get more Google reviews within the rules: the official review link, when to ask, what not to say, replies, and the FTC review rule.',
+        excerpt: 'More Google reviews come from asking every finished project, at the right moment, through the official link, with nothing attached. Here are the Google and FTC rules, the request that stays compliant, and how to reply once reviews come in.',
+        category: 'Local SEO',
+        primaryKeyword: 'how to get more google reviews for contractors',
+        secondaryKeywords: [
+          'google reviews for contractors',
+          'how to ask for google reviews',
+          'google review link',
+          'google review qr code',
+          'contractor review request template',
+          'google review policy incentives',
+          'ftc consumer review rule',
+          'review gating',
+          'how to respond to google reviews',
+          'negative google reviews contractor',
+        ],
+        featuredImageAlt: 'Diagram of a compliant Google review process for a general contractor: final walkthrough, official review link, honest review, and reply',
+        publishedDate: '2026-12-23',
+        updatedDate: '2026-12-23',
+        readingTime: 11,
+        canonicalUrl: `${SITE_URL}/blog/how-to-get-more-google-reviews-for-contractors`,
+        faq: [
+          {
+            question: 'How can a general contractor get more Google reviews?',
+            answer: 'Ask every customer after the project is complete, through the official review link from your Google Business Profile, with a short and neutral request and nothing offered in return. Most contractors with few reviews are not doing poor work; they simply ask inconsistently. Attaching the request to a "project complete" stage in the CRM, with one reminder a few days later, makes it happen on every job.',
+          },
+          {
+            question: 'Can I offer a discount or gift card in exchange for a Google review?',
+            answer: 'No. Google\'s Maps content policy prohibits offering payment, discounts, free goods, or free services in exchange for posting a review, or for revising or removing a negative one, and Google removes that content. Separately, the FTC\'s consumer reviews rule, in effect since October 21, 2024, prohibits incentives with an express or implied requirement that the review express a particular sentiment.',
+          },
+          {
+            question: 'Is it allowed to ask only happy customers for reviews?',
+            answer: 'Not on Google. Google\'s policy says merchants may not "discourage or prohibit negative reviews, or selectively solicit positive reviews from customers." The FTC says its rule does not specifically prohibit asking only satisfied customers, but that the practice could violate the FTC Act. The safe and honest approach is to ask every customer.',
+          },
+          {
+            question: 'How do I get my Google review link or QR code?',
+            answer: 'According to Google Business Profile Help, go to your Business Profile, select Read reviews, then Get more reviews, and copy the link or right click the QR code to save it. Google says review QR codes can currently be generated only in a computer browser, not on mobile devices.',
+          },
+          {
+            question: 'Can I ask customers to mention a service or city in their review?',
+            answer: 'No. Google\'s policy says merchants should not request that specific content be included in a review. Ask for an honest review of the experience in the customer\'s own words. Homeowners usually mention the project type and their town on their own.',
+          },
+          {
+            question: 'Should contractors reply to every Google review?',
+            answer: 'Yes, that is our recommendation, and Google\'s guidance supports it: be professional and polite, keep it short, personalize the reply, respond in a timely manner, and avoid promotions. You must verify the business before replying, replies are checked against Google\'s policies (usually within 10 minutes, sometimes up to 30 days), and the reviewer is notified and can still change their review.',
+          },
+          {
+            question: 'What should a contractor do about a negative Google review?',
+            answer: 'Reply calmly, without sharing private information or attacking the reviewer, apologize where appropriate, and invite the customer to resolve the issue by phone or email. Do not offer a refund or free work in exchange for removing or changing the review: Google prohibits it, and the FTC says paying to change or remove truthful negative reviews may violate the FTC Act. Flag a review only if it violates Google\'s content policies, for example a review from someone who was never a customer or from a competitor.',
+          },
+        ],
+      },
+      'pt-BR': {
+        locale: 'pt-BR',
+        slug: 'como-conseguir-mais-avaliacoes-no-google-para-contractors',
+        path: '/br/blog/como-conseguir-mais-avaliacoes-no-google-para-contractors',
+        title: 'Como Conseguir Mais Avaliações no Google Para Sua Construtora',
+        seoTitle: 'Como Conseguir Mais Avaliações no Google Para Contractors (2026)',
+        metaDescription: 'Como o general contractor consegue mais avaliações no Google dentro da regra: link oficial, quando pedir, o que não dizer, respostas e a regra da FTC.',
+        excerpt: 'Mais avaliação no Google vem de pedir para toda obra entregue, na hora certa, pelo link oficial e sem nada em troca. Veja as regras do Google e da FTC, o pedido que fica dentro delas e como responder quando as avaliações chegam.',
+        category: 'SEO Local',
+        primaryKeyword: 'como conseguir mais avaliações no google para contractors',
+        secondaryKeywords: [
+          'avaliações no google para contractors',
+          'como pedir avaliação no google',
+          'link de avaliação do google',
+          'qr code de avaliação do google',
+          'modelo de pedido de avaliação',
+          'política de avaliações do google',
+          'regra de avaliações da ftc',
+          'pedido seletivo de avaliação',
+          'como responder avaliação no google',
+          'avaliação negativa no google',
+        ],
+        featuredImageAlt: 'Diagrama de um processo de avaliação no Google dentro da regra para um general contractor: vistoria final, link oficial, avaliação sincera e resposta',
+        publishedDate: '2026-12-23',
+        updatedDate: '2026-12-23',
+        readingTime: 11,
+        canonicalUrl: `${SITE_URL}/br/blog/como-conseguir-mais-avaliacoes-no-google-para-contractors`,
+        faq: [
+          {
+            question: 'Como o general contractor consegue mais avaliações no Google?',
+            answer: 'Pedindo para todo cliente depois da entrega da obra, pelo link oficial do Perfil da Empresa no Google, com um pedido curto e neutro e nada em troca. A maioria dos contractors com pouca avaliação não faz obra ruim; só pede de vez em quando. Amarrar o pedido a uma etapa de "obra entregue" no CRM, com um lembrete alguns dias depois, faz o pedido sair em toda obra.',
+          },
+          {
+            question: 'Posso dar desconto ou vale-presente em troca de avaliação no Google?',
+            answer: 'Não. A política de conteúdo do Google Maps proíbe oferecer pagamento, desconto, produto ou serviço grátis em troca de avaliação, ou para mudar ou tirar uma avaliação negativa, e o Google remove esse conteúdo. Além disso, a regra de avaliações da FTC, em vigor desde 21 de outubro de 2024, proíbe incentivo com exigência explícita ou implícita de que a avaliação tenha um tom determinado.',
+          },
+          {
+            question: 'Pode pedir avaliação só para cliente satisfeito?',
+            answer: 'No Google, não. A política do Google diz que a empresa não pode desencorajar ou proibir avaliação negativa, nem pedir avaliação só para quem deve elogiar. A FTC diz que a regra dela não proíbe isso de forma específica, mas que a prática pode violar o FTC Act. O caminho seguro e honesto é pedir para todo cliente.',
+          },
+          {
+            question: 'Como pego o link ou o QR code de avaliação do Google?',
+            answer: 'Pela Central de Ajuda do Perfil da Empresa, abra o seu Perfil da Empresa, escolha Read reviews (ler avaliações) e depois Get more reviews (receber mais avaliações), e copie o link ou clique com o botão direito no QR code para salvar. O Google diz que, por enquanto, o QR code de avaliação só pode ser gerado no navegador do computador, não no celular.',
+          },
+          {
+            question: 'Posso pedir ao cliente que cite o serviço ou a cidade na avaliação?',
+            answer: 'Não. A política do Google diz que a empresa não deve pedir conteúdo específico na avaliação. Peça uma avaliação sincera da experiência, com as palavras do próprio cliente. O dono da casa costuma citar o tipo de obra e a cidade sozinho.',
+          },
+          {
+            question: 'O contractor deve responder toda avaliação no Google?',
+            answer: 'Sim, é a nossa recomendação, e a orientação do Google vai na mesma linha: seja profissional e educado, seja breve, personalize a resposta, responda no tempo certo e evite promoção. A empresa precisa estar verificada para responder, a resposta é conferida contra a política do Google (costuma levar até 10 minutos, às vezes até 30 dias), e quem avaliou é avisado e ainda pode mudar a avaliação.',
+          },
+          {
+            question: 'O que o contractor faz com uma avaliação negativa no Google?',
+            answer: 'Responde com calma, sem expor informação pessoal nem atacar quem avaliou, pede desculpa quando couber e convida o cliente a resolver por telefone ou e-mail. Não ofereça reembolso nem serviço grátis para tirar ou mudar a avaliação: o Google proíbe, e a FTC diz que pagar para mudar ou tirar avaliação negativa verdadeira pode violar o FTC Act. Denuncie só avaliação que viola a política de conteúdo do Google, como a de quem nunca foi cliente ou a de um concorrente.',
+          },
+        ],
+      },
+    },
+  },
 ]
 
 // ─── Legacy compat shims (keep existing imports working) ─────────────────────
